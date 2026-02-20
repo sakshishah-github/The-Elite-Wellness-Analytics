@@ -61,9 +61,9 @@ To replicate this analysis:
 
 ---
 ## 👤 About the Author
-**Sakshi Shah** * **Candidate:** MS in Business Analytics, Suffolk University (Expected May 2026)
+**Sakshi Shah** MS in Business Analytics, Suffolk University (Expected May 2026)
 * **Experience:** 5+ years as a Business Analyst (Capgemini, SEED Suffolk Clinic)
 * **Specialization:** Enterprise Data Management, Data Governance, and Business Analytics.
 * **Location:** Boston, MA
 
-[LinkedIn Profile](www.linkedin.com/in/sakshi-shah-4599a4145)
+[LinkedIn Profile](https://www.linkedin.com/in/sakshi-shah-4599a4145/)
